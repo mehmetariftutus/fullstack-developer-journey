@@ -1,5 +1,1 @@
-{
-    "name": "Mehmet",
-    "age": 25,
-    "city": "Duisburg"
-}
+[{"name": "Julia", "age": 26, "grade": 90}, {"name": "Arif", "age": 29, "grade": 66}, {"name": "Gaye", "age": 51, "grade": 88}, {"name": "Tuna", "age": 22, "grade": 44}]
