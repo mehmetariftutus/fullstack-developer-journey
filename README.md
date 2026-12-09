@@ -1,51 +1,111 @@
-Full Stack Developer Journey
-About Me
-Computer Engineering student transitioning from Embedded Systems to Full Stack Development.
+# 🚀 Full Stack Developer Journey
 
-Current Background
-C
-C++
-STM32
-CAN
-SPI
-I2C
-UART
-Embedded Systems
-VHDL
-FPGA Fundamentals
-Long-Term Goals
-Full Stack Development
-Backend Engineering
-Python
-SQL
-Linux
-Docker
-System Design
-Ethical Hacking
-Cyber Security
-Current Focus
-Phase 0 - Development Environment
+## About Me
 
-Learning:
+Computer Engineering student transitioning from Embedded Systems to Full Stack Development and Cyber Security.
 
-VS Code
-Terminal
-Git
-GitHub
-Python Environment
-Roadmap
-Phase 0 - Development Environment
-Phase 1 - Python Refresh
-Phase 2 - Algorithms & Data Structures
-Phase 3 - SQL & PostgreSQL
-Phase 4 - Backend Development
-Phase 5 - Docker
-Phase 6 - Frontend Foundations
-Phase 7 - React
-Phase 8 - Full Stack Project
-Ethical Hacking Fundamentals
-Progress Log
-2026-12-05
-Repository created
-Local environment initialized
-README created
+## Current Background
+
+- C
+- C++
+- STM32
+- CAN
+- SPI
+- I2C
+- UART
+- Embedded Systems
+- VHDL
+- FPGA Fundamentals
+
+## Long-Term Goals
+
+- Backend Engineering
+- Full Stack Development
+- Cyber Security
+- Ethical Hacking
+- Linux
+- Networking
+- System Design
+- AI for Security
+
+---
+
+## Current Focus
+
+Algorithms & Data Structures
+
+---
+
+## Roadmap
+
+### Foundations
+
+- [x] Git & GitHub
+- [x] Python Fundamentals
+- [x] Object-Oriented Programming
+
+### Core Computer Science
+
+- [ ] Algorithms & Data Structures
+- [ ] Linux Fundamentals
+- [ ] Networking Fundamentals
+
+### Backend Engineering
+
+- [ ] SQL
+- [ ] PostgreSQL
+- [ ] FastAPI
+- [ ] System Design
+- [ ] Docker
+
+### Security
+
+- [ ] Web Security
+- [ ] Ethical Hacking Fundamentals
+
+### Frontend
+
+- [ ] Frontend Foundations
+- [ ] React
+
+### Future
+
+- [ ] AI for Security
+
+---
+
+## Completed Projects
+
+### Student Management System
+
+Features:
+
+- Add Student
+- List Students
+- Search Student
+- Edit Student
+- Delete Student
+- JSON Persistence
+
+### OOP Project
+
+Concepts:
+
+- Classes
+- Objects
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Modular Design
+
+---
+
+## Progress Log
+
+### December 2026
+
+- Repository initialized
+- Python environment configured
+- Student Management System CRUD application completed
+- OOP project completed
+- Inheritance and polymorphism implemented
