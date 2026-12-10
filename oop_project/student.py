@@ -19,7 +19,3 @@ class Student:
             print("Invalid grade. Please enter a grade between 0 and 100.")
     def __str__(self):
         return f"Name: {self.name}, Age: {self.age}, Grade: {self.grade}"
-    def get_average_grade(self, students):
-        totalgrade = sum(student.grade for student in students)
-        average = totalgrade / len(students)
-        return average

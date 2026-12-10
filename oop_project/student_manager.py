@@ -26,3 +26,7 @@ class StudentManager:
     def get_passing_students(self):
         passing_students = [student for student in self.students if student.is_passing()]
         return passing_students
+    def get_average_grade(self, students):
+        totalgrade = sum(student.grade for student in students)
+        average = totalgrade / len(students)
+        return average
