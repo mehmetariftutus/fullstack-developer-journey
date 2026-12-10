@@ -1,3 +1,5 @@
+import json
+from student import Student
 class StudentManager:
     def __init__(self):
         self.students = []
@@ -13,8 +15,7 @@ class StudentManager:
         return None
     def get_average_grade(self):
         totalgrade = sum(student.grade for student in self.students)
-        average = totalgrade / len(self.students)
-        return average
+        return totalgrade / len(self.students)
     def remove_student(self, name):
         for student in self.students:
             if student.name.lower() == name.lower():
@@ -26,7 +27,20 @@ class StudentManager:
     def get_passing_students(self):
         passing_students = [student for student in self.students if student.is_passing()]
         return passing_students
-    def get_average_grade(self, students):
-        totalgrade = sum(student.grade for student in students)
-        average = totalgrade / len(students)
-        return average
+    def save_students(self):
+        with open("students.json", "w") as file:
+            json.dump(
+                [student.to_dict() for student in self.students], file, indent=4
+        )
+    def load_students(self):
+        with open("students.json", "r") as file:
+            data = json.load(file)
+
+        self.students = [
+            Student(
+                student["name"],
+                student["age"],
+                student["grade"]
+            )
+            for student in data
+        ]
