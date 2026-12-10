@@ -44,9 +44,34 @@ Algorithms & Data Structures
 - [x] Python Fundamentals
 - [x] Object-Oriented Programming
 
+### Algorithms & Data Structures
+
+#### Searching
+
+- [x] Index Access
+- [x] Linear Search
+- [x] Binary Search
+
+#### Sorting
+
+- [x] Bubble Sort
+- [x] Insertion Sort
+- [x] Selection Sort
+- [x] Merge Sort
+- [x] Quick Sort
+- [x] Heap Sort
+
+#### Data Structures
+
+- [ ] Stack
+- [ ] Queue
+- [ ] Linked List
+- [ ] Hash Table
+- [ ] Tree
+- [ ] Graph
+
 ### Core Computer Science
 
-- [ ] Algorithms & Data Structures
 - [ ] Linux Fundamentals
 - [ ] Networking Fundamentals
 
@@ -118,18 +143,21 @@ Implemented:
 - Inheritance and polymorphism implemented
 - JSON serialization implemented
 - JSON save/load functionality implemented
+- Searching algorithms implemented
+- Sorting algorithms implemented
+- Merge Sort and recursion fundamentals completed
 
 ---
 
 ## Next Milestones
 
-1. Big O Notation
-2. Bubble Sort
-3. Merge Sort
-4. Stack
-5. Queue
-6. Linked List
-7. Hash Table
-8. Tree
-9. SQL Fundamentals
-10. PostgreSQL
+1. Stack
+2. Queue
+3. Linked List
+4. Hash Table
+5. Tree
+6. Graph
+7. SQL Fundamentals
+8. PostgreSQL
+9. FastAPI
+10. Docker
