@@ -89,14 +89,19 @@ Features:
 
 ### OOP Project
 
-Concepts:
+Implemented:
 
-- Classes
-- Objects
+- Student Class
+- StudentManager Class
+- Classes & Objects
 - Encapsulation
 - Inheritance
 - Polymorphism
 - Modular Design
+- @property
+- @setter
+- JSON Persistence
+- Save / Load Student Data
 
 ---
 
@@ -108,4 +113,23 @@ Concepts:
 - Python environment configured
 - Student Management System CRUD application completed
 - OOP project completed
+- StudentManager abstraction implemented
+- Encapsulation implemented using @property and @setter
 - Inheritance and polymorphism implemented
+- JSON serialization implemented
+- JSON save/load functionality implemented
+
+---
+
+## Next Milestones
+
+1. Big O Notation
+2. Bubble Sort
+3. Merge Sort
+4. Stack
+5. Queue
+6. Linked List
+7. Hash Table
+8. Tree
+9. SQL Fundamentals
+10. PostgreSQL
