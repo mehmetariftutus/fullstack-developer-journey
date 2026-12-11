@@ -1,58 +1,72 @@
-# 🚀 Full Stack Developer Journey
+# 🚀 Computer Science, Security & AI Journey
 
-## About Me
+## Vision
 
-Computer Engineering student transitioning from Embedded Systems to Full Stack Development and Cyber Security.
+My goal is not just to become a web developer or backend developer.
 
-## Current Background
+I want to build a deep understanding of computer science, security, systems, and artificial intelligence in order to eventually design and build complex software systems, security tools, and AI-powered platforms.
 
-- C
-- C++
-- STM32
-- CAN
-- SPI
-- I2C
-- UART
-- Embedded Systems
-- VHDL
-- FPGA Fundamentals
-
-## Long-Term Goals
-
-- Backend Engineering
-- Full Stack Development
-- Cyber Security
-- Ethical Hacking
-- Linux
-- Networking
-- System Design
-- AI for Security
+This repository documents that journey from fundamentals to advanced engineering topics.
 
 ---
 
-## Current Focus
+# Current Progress
 
-Algorithms & Data Structures
+## Phase 01 – Python Refresh ✅
+
+Topics covered:
+
+- Python Fundamentals
+- Functions
+- Modules
+- File Handling
+- JSON
+- Basic Project Development
+
+Projects:
+
+- Student Manager
+- JSON Persistence
 
 ---
 
-## Roadmap
+## Phase 02 – Object-Oriented Programming ✅
 
-### Foundations
+Topics covered:
 
-- [x] Git & GitHub
-- [x] Python Fundamentals
-- [x] Object-Oriented Programming
+- Classes & Objects
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Properties
+- Setters & Getters
+- Modular Design
 
-### Algorithms & Data Structures
+Projects:
 
-#### Searching
+- Student Class
+- StudentManager Class
+- Persistent JSON Storage
+
+---
+
+## Phase 03 – Algorithms & Data Structures ⏳
+
+### Big O
+
+- [x] O(1)
+- [x] O(log n)
+- [x] O(n)
+- [x] O(n²)
+- [x] O(n log n)
+
+### Searching
 
 - [x] Index Access
 - [x] Linear Search
 - [x] Binary Search
 
-#### Sorting
+### Sorting
 
 - [x] Bubble Sort
 - [x] Insertion Sort
@@ -61,103 +75,194 @@ Algorithms & Data Structures
 - [x] Quick Sort
 - [x] Heap Sort
 
-#### Data Structures
+### Recursion
 
-- [ ] Stack
-- [ ] Queue
-- [ ] Linked List
-- [ ] Hash Table
-- [ ] Tree
-- [ ] Graph
+- [x] Countdown
+- [x] Factorial
+- [x] Merge Sort Recursion
 
-### Core Computer Science
+### Core Data Structures
 
-- [ ] Linux Fundamentals
-- [ ] Networking Fundamentals
+- [x] Stack
+- [x] Queue
+- [x] Linked List
+- [x] Hash Table
+- [x] Binary Search Tree
 
-### Backend Engineering
+### Graph Fundamentals
 
-- [ ] SQL
-- [ ] PostgreSQL
-- [ ] FastAPI
-- [ ] System Design
-- [ ] Docker
+- [x] Graph Representation
+- [x] BFS
+- [x] DFS
 
-### Security
+### Next Topics
 
-- [ ] Web Security
-- [ ] Ethical Hacking Fundamentals
-
-### Frontend
-
-- [ ] Frontend Foundations
-- [ ] React
-
-### Future
-
-- [ ] AI for Security
+- [ ] Heap
+- [ ] Priority Queue
+- [ ] Trie
+- [ ] AVL Trees
+- [ ] Dynamic Programming
+- [ ] Greedy Algorithms
+- [ ] Backtracking
 
 ---
 
-## Completed Projects
+# Long-Term Roadmap
 
-### Student Management System
+## Phase 04 – Advanced Algorithms
 
-Features:
-
-- Add Student
-- List Students
-- Search Student
-- Edit Student
-- Delete Student
-- JSON Persistence
-
-### OOP Project
-
-Implemented:
-
-- Student Class
-- StudentManager Class
-- Classes & Objects
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Modular Design
-- @property
-- @setter
-- JSON Persistence
-- Save / Load Student Data
+- Dynamic Programming
+- Greedy Algorithms
+- Backtracking
+- Dijkstra
+- A*
+- Topological Sort
+- Union-Find
 
 ---
 
-## Progress Log
+## Phase 05 – Mathematics for Computing
 
-### December 2026
-
-- Repository initialized
-- Python environment configured
-- Student Management System CRUD application completed
-- OOP project completed
-- StudentManager abstraction implemented
-- Encapsulation implemented using @property and @setter
-- Inheritance and polymorphism implemented
-- JSON serialization implemented
-- JSON save/load functionality implemented
-- Searching algorithms implemented
-- Sorting algorithms implemented
-- Merge Sort and recursion fundamentals completed
+- Discrete Mathematics
+- Logic
+- Set Theory
+- Combinatorics
+- Linear Algebra
+- Probability
+- Statistics
+- Calculus
 
 ---
 
-## Next Milestones
+## Phase 06 – Operating Systems
 
-1. Stack
-2. Queue
-3. Linked List
-4. Hash Table
-5. Tree
-6. Graph
-7. SQL Fundamentals
-8. PostgreSQL
-9. FastAPI
-10. Docker
+- Processes
+- Threads
+- Scheduling
+- Memory Management
+- Virtual Memory
+- File Systems
+- Concurrency
+
+---
+
+## Phase 07 – Linux
+
+- Bash
+- Process Management
+- Permissions
+- SSH
+- Automation
+- Shell Scripting
+- System Administration
+
+---
+
+## Phase 08 – Networking
+
+- OSI Model
+- TCP/IP
+- DNS
+- DHCP
+- Routing
+- Switching
+- HTTP
+- HTTPS
+- TLS
+- VPN
+
+---
+
+## Phase 09 – Databases
+
+- SQL
+- PostgreSQL
+- Indexing
+- Transactions
+- Query Optimization
+- Database Design
+
+---
+
+## Phase 10 – Backend Engineering
+
+- REST APIs
+- FastAPI
+- Authentication
+- Authorization
+- Redis
+- Message Queues
+- Scalable Architectures
+
+---
+
+## Phase 11 – Security
+
+- Cryptography
+- Hashing
+- Web Security
+- OWASP
+- Active Directory
+- Reverse Engineering
+- Malware Fundamentals
+- Binary Exploitation
+
+---
+
+## Phase 12 – Machine Learning
+
+- NumPy
+- Pandas
+- Machine Learning
+- Neural Networks
+- Deep Learning
+- PyTorch
+
+---
+
+## Phase 13 – Modern AI Systems
+
+- Transformers
+- Embeddings
+- Vector Databases
+- RAG
+- Agent Systems
+- LLM Architectures
+- Fine-Tuning
+
+---
+
+## Phase 14 – Distributed Systems
+
+- Scalability
+- Load Balancing
+- Distributed Storage
+- Event-Driven Architectures
+- Caching
+- Fault Tolerance
+
+---
+
+## Phase 15 – Large Scale System Design
+
+- Search Systems
+- Recommendation Systems
+- AI Platforms
+- Cloud Architectures
+- LLM Infrastructure
+
+---
+
+# Philosophy
+
+The goal of this repository is not to learn technologies as quickly as possible.
+
+The goal is to build strong foundations in:
+
+- Computer Science
+- Software Engineering
+- Security
+- Systems Programming
+- Artificial Intelligence
+
+so that complex systems can be understood, designed, secured, and eventually built from scratch.
