@@ -120,14 +120,58 @@ class HashTable:
                 return True
         return False
 
-hash_table = HashTable()
+class TreeNode:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
 
-hash_table.insert("Arif", 90)
-hash_table.insert("John", 85)
+class BinarySearchTree:
+    def __init__(self):
+        self.root = None
+    def insert(self, data):
+        new_node = TreeNode(data)
 
-print(hash_table.get("Arif"))
+        if self.root is None:
+            self.root = new_node
+            return
 
-hash_table.delete("Arif")
+        current = self.root
 
-print(hash_table.get("Arif"))
+        while True:
 
+            if data < current.data:
+
+                if current.left is None:
+                    current.left = new_node
+                    return
+
+                current = current.left
+
+            else:
+
+                if current.right is None:
+                    current.right = new_node
+                    return
+
+                current = current.right
+    def find(self, data):
+        current = self.root
+        while current:
+            if current.data == data:
+                return True
+            elif data < current.data:
+                current = current.left
+            elif data > current.data:
+                current = current.right
+        return False
+
+
+
+tree = BinarySearchTree()
+
+tree.insert(30)
+tree.insert(20)
+tree.insert(40)
+tree.insert(10)
+tree.insert(25)
