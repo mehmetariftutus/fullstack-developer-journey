@@ -1,12 +1,19 @@
-# 🚀 Computer Science, Security & AI Journey
+# 🚀 Full Stack Developer Journey
 
 ## Vision
 
-My goal is not just to become a web developer or backend developer.
+This repository documents my journey from software fundamentals to advanced software engineering.
 
-I want to build a deep understanding of computer science, security, systems, and artificial intelligence in order to eventually design and build complex software systems, security tools, and AI-powered platforms.
+The goal is not only to become a full stack developer, but also to build strong foundations in:
 
-This repository documents that journey from fundamentals to advanced engineering topics.
+- Computer Science
+- Software Engineering
+- Cyber Security
+- Linux & Networking
+- Artificial Intelligence
+- System Design
+
+The long-term objective is to understand how complex software systems are built, secured, scaled, and eventually design advanced systems of my own.
 
 ---
 
@@ -14,7 +21,7 @@ This repository documents that journey from fundamentals to advanced engineering
 
 ## Phase 01 – Python Refresh ✅
 
-Topics covered:
+### Topics Covered
 
 - Python Fundamentals
 - Functions
@@ -23,7 +30,7 @@ Topics covered:
 - JSON
 - Basic Project Development
 
-Projects:
+### Projects
 
 - Student Manager
 - JSON Persistence
@@ -32,7 +39,7 @@ Projects:
 
 ## Phase 02 – Object-Oriented Programming ✅
 
-Topics covered:
+### Topics Covered
 
 - Classes & Objects
 - Encapsulation
@@ -42,7 +49,7 @@ Topics covered:
 - Setters & Getters
 - Modular Design
 
-Projects:
+### Projects
 
 - Student Class
 - StudentManager Class
@@ -50,7 +57,7 @@ Projects:
 
 ---
 
-## Phase 03 – Algorithms & Data Structures ⏳
+## Phase 03 – Algorithms & Data Structures ✅
 
 ### Big O
 
@@ -79,7 +86,7 @@ Projects:
 
 - [x] Countdown
 - [x] Factorial
-- [x] Merge Sort Recursion
+- [x] Merge Sort
 
 ### Core Data Structures
 
@@ -87,23 +94,42 @@ Projects:
 - [x] Queue
 - [x] Linked List
 - [x] Hash Table
-- [x] Binary Search Tree
+- [x] Binary Search Tree (BST)
+
+### Advanced Data Structures
+
+- [x] Heap
+- [x] Priority Queue
+- [x] Trie
+- [x] AVL Tree
 
 ### Graph Fundamentals
 
 - [x] Graph Representation
-- [x] BFS
-- [x] DFS
+- [x] Breadth First Search (BFS)
+- [x] Depth First Search (DFS)
 
-### Next Topics
+### Outcome
 
-- [ ] Heap
-- [ ] Priority Queue
-- [ ] Trie
-- [ ] AVL Trees
+Learned the fundamental algorithms and data structures used throughout software engineering and computer science.
+
+---
+
+## Current Focus
+
+➡️ Phase 04 – Advanced Algorithms
+
+Upcoming topics:
+
+- [ ] Red-Black Tree
+- [ ] Union-Find
 - [ ] Dynamic Programming
 - [ ] Greedy Algorithms
 - [ ] Backtracking
+- [ ] Topological Sort
+- [ ] Dijkstra
+- [ ] A*
+- [ ] Bellman-Ford
 
 ---
 
@@ -111,13 +137,15 @@ Projects:
 
 ## Phase 04 – Advanced Algorithms
 
+- Red-Black Tree
+- Union-Find
 - Dynamic Programming
 - Greedy Algorithms
 - Backtracking
+- Topological Sort
 - Dijkstra
 - A*
-- Topological Sort
-- Union-Find
+- Bellman-Ford
 
 ---
 
@@ -139,18 +167,21 @@ Projects:
 - Processes
 - Threads
 - Scheduling
+- Concurrency
+- Synchronization
 - Memory Management
 - Virtual Memory
 - File Systems
-- Concurrency
 
 ---
 
 ## Phase 07 – Linux
 
 - Bash
-- Process Management
+- Filesystem
 - Permissions
+- Processes
+- Services
 - SSH
 - Automation
 - Shell Scripting
@@ -166,6 +197,7 @@ Projects:
 - DHCP
 - Routing
 - Switching
+- NAT
 - HTTP
 - HTTPS
 - TLS
@@ -177,10 +209,11 @@ Projects:
 
 - SQL
 - PostgreSQL
-- Indexing
-- Transactions
-- Query Optimization
 - Database Design
+- Transactions
+- ACID
+- Indexing
+- Query Optimization
 
 ---
 
@@ -190,26 +223,39 @@ Projects:
 - FastAPI
 - Authentication
 - Authorization
+- OAuth
+- JWT
 - Redis
 - Message Queues
-- Scalable Architectures
+- Event-Driven Systems
 
 ---
 
-## Phase 11 – Security
+## Phase 11 – Frontend Engineering
+
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+- Frontend Architecture
+
+---
+
+## Phase 12 – Security
 
 - Cryptography
 - Hashing
 - Web Security
-- OWASP
-- Active Directory
+- OWASP Top 10
+- Active Directory Fundamentals
 - Reverse Engineering
 - Malware Fundamentals
 - Binary Exploitation
 
 ---
 
-## Phase 12 – Machine Learning
+## Phase 13 – Machine Learning
 
 - NumPy
 - Pandas
@@ -220,49 +266,74 @@ Projects:
 
 ---
 
-## Phase 13 – Modern AI Systems
+## Phase 14 – Modern AI Systems
 
 - Transformers
 - Embeddings
 - Vector Databases
 - RAG
 - Agent Systems
-- LLM Architectures
+- Multi-Agent Architectures
 - Fine-Tuning
 
 ---
 
-## Phase 14 – Distributed Systems
+## Phase 15 – Distributed Systems
 
 - Scalability
 - Load Balancing
 - Distributed Storage
-- Event-Driven Architectures
-- Caching
 - Fault Tolerance
+- Event Streaming
+- Caching
+- System Reliability
 
 ---
 
-## Phase 15 – Large Scale System Design
+## Phase 16 – Large Scale System Design
 
 - Search Systems
 - Recommendation Systems
 - AI Platforms
 - Cloud Architectures
 - LLM Infrastructure
+- Large Scale Software Systems
+
+---
+
+# Repository Structure
+
+```text
+fullstack-developer-journey
+│
+├── phase-01-python-refresh
+│
+├── phase-02-object-oriented-programming
+│
+├── phase-03-algorithms-and-data-structures
+│   ├── README.md
+│   ├── searching.py
+│   ├── sorting.py
+│   ├── linked_list.py
+│   ├── hash_table.py
+│   ├── bst.py
+│   ├── heap.py
+│   ├── priority_queue.py
+│   ├── trie.py
+│   └── avl_tree.py
+│
+├── README.md
+└── .gitignore
+```
 
 ---
 
 # Philosophy
 
-The goal of this repository is not to learn technologies as quickly as possible.
+The goal is not to rush through technologies.
 
-The goal is to build strong foundations in:
+The goal is to build strong foundations in computer science, software engineering, security, and artificial intelligence so that increasingly complex systems can be understood, designed, secured, and eventually built from scratch.
 
-- Computer Science
-- Software Engineering
-- Security
-- Systems Programming
-- Artificial Intelligence
+Every phase builds on the previous one.
 
-so that complex systems can be understood, designed, secured, and eventually built from scratch.
+Slow progress with strong understanding is preferred over fast progress without foundations.

@@ -1,41 +1,34 @@
 # Phase 03 - Algorithms & Data Structures
 
-This phase focuses on understanding the fundamental algorithms and data structures used throughout software engineering, computer science, cybersecurity, operating systems, networking, databases, and AI systems.
+This phase focuses on understanding the most important data structures and algorithms used in software engineering.
 
-The goal is not only to implement the structures, but to understand:
+The goal is not only to implement them, but also to understand:
 
-- What problem they solve
+- Why they exist
+- What problems they solve
 - When they should be used
-- Their advantages and disadvantages
+- Their time complexity
 - Their real-world applications
 
 ---
 
-# Time Complexity (Big O)
+# Topics Covered
 
-## Purpose
+## Time Complexity (Big O)
 
-Big O is used to evaluate how algorithm performance changes as input size grows.
+### Purpose
 
-## Quick Reference
+Measure how algorithm performance changes as input size grows.
 
-| Complexity | Meaning |
-|------------|----------|
+### Quick Reference
+
+| Complexity | Description |
+|------------|-------------|
 | O(1) | Constant |
 | O(log n) | Logarithmic |
 | O(n) | Linear |
 | O(n log n) | Efficient sorting |
 | O(n²) | Nested loops |
-
-## Examples
-
-```text
-O(1)       -> Dictionary lookup
-O(log n)   -> Binary Search
-O(n)       -> Linear Search
-O(n log n) -> Merge Sort
-O(n²)      -> Bubble Sort
-```
 
 ---
 
@@ -43,16 +36,7 @@ O(n²)      -> Bubble Sort
 
 ## Linear Search
 
-### Purpose
-
-Search each element one by one.
-
-### Best For
-
-```text
-Small datasets
-Unsorted data
-```
+Search every element sequentially.
 
 ### Complexity
 
@@ -64,11 +48,9 @@ O(n)
 
 ## Binary Search
 
-### Purpose
+Repeatedly divides the search space in half.
 
-Repeatedly divide the search space in half.
-
-### Requirements
+### Requirement
 
 ```text
 Sorted data
@@ -80,67 +62,45 @@ Sorted data
 O(log n)
 ```
 
-### Best For
-
-```text
-Large sorted datasets
-```
-
 ---
 
 # Sorting Algorithms
 
 ## Bubble Sort
 
-### Complexity
-
 ```text
 O(n²)
 ```
 
-### Notes
-
-Easy to understand but inefficient.
-
----
-
-## Insertion Sort
-
-### Complexity
-
-```text
-O(n²)
-```
-
-### Notes
-
-Efficient for very small datasets.
+Simple but inefficient.
 
 ---
 
 ## Selection Sort
 
-### Complexity
+```text
+O(n²)
+```
+
+Repeatedly places the minimum element.
+
+---
+
+## Insertion Sort
 
 ```text
 O(n²)
 ```
 
-### Notes
-
-Find minimum and place it correctly.
+Good for small datasets.
 
 ---
 
 ## Merge Sort
 
-### Complexity
-
 ```text
 O(n log n)
 ```
-
-### Notes
 
 Uses Divide and Conquer.
 
@@ -148,51 +108,41 @@ Uses Divide and Conquer.
 
 ## Quick Sort
 
-### Complexity
-
 ```text
 Average: O(n log n)
 Worst:   O(n²)
 ```
 
-### Notes
-
-Very common and efficient in practice.
+Very common in practice.
 
 ---
 
 ## Heap Sort
 
-### Complexity
-
 ```text
 O(n log n)
 ```
 
-### Notes
-
-Built using Heap data structure.
+Uses a Heap internally.
 
 ---
 
 # Recursion
 
-## Purpose
-
 A function calling itself.
 
-### Examples
+### Important Rule
+
+Always have a base case.
+
+### Common Applications
 
 ```text
-Factorial
-Countdown
-Tree Traversal
+Trees
+Graphs
+Backtracking
 Merge Sort
 ```
-
-### Important
-
-Always define a base case.
 
 ---
 
@@ -205,7 +155,7 @@ LIFO
 Last In First Out
 ```
 
-## Core Operations
+### Operations
 
 ```python
 push()
@@ -213,7 +163,7 @@ pop()
 peek()
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
 Browser Back Button
@@ -233,7 +183,7 @@ FIFO
 First In First Out
 ```
 
-## Core Operations
+### Operations
 
 ```python
 enqueue()
@@ -241,34 +191,22 @@ dequeue()
 peek()
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
 Print Queue
-Task Processing
-Request Handling
+Task Queue
 Breadth First Search (BFS)
+Request Processing
 ```
 
 ---
 
 # Linked List
 
-## Purpose
+Store data in nodes connected by references.
 
-Store data in connected nodes.
-
-## Structure
-
-```text
-Node
-↓
-Node
-↓
-Node
-```
-
-## Advantages
+### Advantages
 
 ```text
 Fast insertions
@@ -276,54 +214,45 @@ Fast deletions
 Dynamic size
 ```
 
-## Disadvantages
+### Disadvantages
 
 ```text
-Slow searching
+Slow search
 No direct indexing
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
-Frequent inserts and deletes
-Dynamic collections
+Dynamic datasets
+Frequent inserts/deletes
 ```
 
 ---
 
 # Hash Table
 
-## Purpose
-
 Store key-value pairs.
 
-## Example
+### Example
 
 ```python
 users["mehmet"]
 ```
 
-## Advantages
-
-```text
-Very fast lookup
-Very fast insertion
-```
-
-## Complexity
+### Complexity
 
 ```text
 Average O(1)
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
 User lookup
 Caching
-Configuration data
 Mappings
+Configuration storage
 ```
 
 ---
@@ -336,55 +265,131 @@ Mappings
 Left < Root < Right
 ```
 
-## Advantages
+### Advantages
 
 ```text
 Ordered data
-Efficient searching
+Efficient search
 ```
 
-## Best Use Cases
+### Problem
+
+Can become unbalanced.
+
+Example:
 
 ```text
-Sorted data
-Range queries
-Ordered traversal
+10
+ \
+  20
+   \
+    30
+```
+
+Performance can degrade to:
+
+```text
+O(n)
+```
+
+---
+
+# AVL Tree
+
+Self-balancing Binary Search Tree.
+
+### Purpose
+
+Maintain BST performance by automatically balancing the tree.
+
+### Balance Factor
+
+```text
+Left Height - Right Height
+```
+
+Valid values:
+
+```text
+-1
+0
+1
+```
+
+### Rotations
+
+#### LL (Left Left)
+
+```text
+Right Rotation
+```
+
+#### RR (Right Right)
+
+```text
+Left Rotation
+```
+
+#### LR (Left Right)
+
+```text
+Left Rotation
++
+Right Rotation
+```
+
+#### RL (Right Left)
+
+```text
+Right Rotation
++
+Left Rotation
+```
+
+### Benefit
+
+Maintains:
+
+```text
+Search: O(log n)
+Insert: O(log n)
+Delete: O(log n)
 ```
 
 ---
 
 # Graph
 
-## Purpose
+Represents relationships between entities.
 
-Represent relationships and connections.
-
-## Examples
-
-```text
-Road Maps
-Computer Networks
-Social Networks
-Dependencies
-```
-
-## Structure
+### Structure
 
 ```text
 Nodes + Edges
 ```
 
+### Use Cases
+
+```text
+Maps
+Networks
+Social Media
+Dependencies
+```
+
 ---
 
-# Breadth First Search (BFS)
+# BFS
 
-## Uses
+Breadth First Search
+
+### Uses
 
 ```text
 Queue
 ```
 
-## Best For
+### Best For
 
 ```text
 Shortest path in unweighted graphs
@@ -393,21 +398,22 @@ Level-order traversal
 
 ---
 
-# Depth First Search (DFS)
+# DFS
 
-## Uses
+Depth First Search
+
+### Uses
 
 ```text
 Stack
+or
+Recursion
 ```
 
-or recursion.
-
-## Best For
+### Best For
 
 ```text
 Exploration
-Path finding
 Tree traversal
 Backtracking
 ```
@@ -416,11 +422,7 @@ Backtracking
 
 # Heap
 
-## Purpose
-
-Quick access to highest or lowest priority item.
-
-## Types
+Stores data by priority.
 
 ### Max Heap
 
@@ -434,65 +436,48 @@ Parent >= Children
 Parent <= Children
 ```
 
-## Important
+### Important
 
 ```text
-A Heap is NOT sorted.
-A Heap is NOT optimized for searching.
+Not sorted
+Not designed for searching
+Designed for priorities
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
 Task Scheduling
-Priority Systems
 Operating Systems
-Event Processing
+Priority Systems
 ```
 
 ---
 
 # Priority Queue
 
-## Built Using
+Built on top of a Heap.
 
-```text
-Heap
-```
-
-## Purpose
+### Purpose
 
 Always process highest-priority item first.
 
-## Example
+### Use Cases
 
 ```text
 Hospital Triage
 CPU Scheduling
+Task Managers
 Game Events
-Job Scheduling
 ```
 
 ---
 
 # Trie
 
-## Purpose
+Tree structure optimized for prefix-based searching.
 
-Efficient prefix searching.
-
-## Example
-
-```text
-car
-card
-care
-cat
-```
-
-Shared prefixes are stored once.
-
-## Core Operations
+### Operations
 
 ```python
 insert()
@@ -500,36 +485,22 @@ search()
 starts_with()
 ```
 
-## Best Use Cases
+### Use Cases
 
 ```text
 Autocomplete
 Search Suggestions
 Dictionaries
-IDE Code Suggestions
+IDE Code Completion
 ```
 
-## Why Not Hash Table?
-
-Hash Tables are good for:
-
-```text
-Exact lookup
-```
-
-Tries are good for:
-
-```text
-Prefix lookup
-```
-
-Example:
+### Example
 
 ```text
 ca
 ```
 
-↓
+Returns:
 
 ```text
 car
@@ -542,14 +513,15 @@ cat
 
 # Quick Selection Guide
 
-| Problem | Best Data Structure |
-|----------|-------------------|
+| Problem | Data Structure |
+|----------|---------------|
 | Browser Back Button | Stack |
 | Print Queue | Queue |
 | Username Lookup | Hash Table |
 | Ordered Data | BST |
+| Self-balancing Ordered Data | AVL Tree |
 | Networks & Maps | Graph |
-| Shortest Path (Basic) | BFS |
+| Shortest Path (Unweighted) | BFS |
 | Exploration | DFS |
 | Highest Priority Item | Heap |
 | Priority Processing | Priority Queue |
@@ -559,14 +531,14 @@ cat
 
 # Key Takeaway
 
-There is no "best" data structure.
+There is no universally best data structure.
 
-The correct data structure depends on the problem being solved.
+The correct choice depends on the problem.
 
-As a software engineer, the most important skill is knowing:
+Ask:
 
 ```text
 What problem am I solving?
 
-Which data structure is designed for that problem?
+Which data structure is designed for it?
 ```
